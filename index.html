@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ProxyHub - Premium Proxy Service</title>
+    <title>Bán Proxy Chất Lượng Cao</title>
     <style>
         * {
             margin: 0;
@@ -13,1066 +13,245 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            background: #000000;
-            color: #ffffff;
+            font-family: Arial, sans-serif;
             line-height: 1.6;
+            color: #333;
+            background: #fff;
         }
 
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background: rgba(0, 0, 0, 0.95);
-            backdrop-filter: blur(10px);
-            padding: 1rem 2rem;
-            z-index: 1000;
-            border-bottom: 1px solid #1a1a1a;
-        }
-
-        .nav-container {
-            max-width: 1400px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #14b8a6;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        .nav-links a {
-            color: #a3a3a3;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: #ffffff;
-        }
-
-        .cta-button {
-            background: #ffffff;
-            color: #000000;
-            padding: 0.6rem 1.5rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s;
-        }
-
-        .cta-button:hover {
-            background: #e5e5e5;
-            transform: translateY(-2px);
-        }
-
-        /* Hero Section */
-        .hero {
-            padding: 10rem 2rem 6rem;
-            text-align: center;
+        .container {
             max-width: 1200px;
             margin: 0 auto;
+            padding: 20px;
         }
 
-        .hero-badge {
-            display: inline-block;
-            background: rgba(20, 184, 166, 0.1);
-            color: #14b8a6;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            font-size: 0.875rem;
-            margin-bottom: 2rem;
-            border: 1px solid rgba(20, 184, 166, 0.2);
+        header {
+            background: #f4f4f4;
+            padding: 20px 0;
+            border-bottom: 2px solid #ddd;
+            margin-bottom: 30px;
         }
 
-        .hero h1 {
-            font-size: 4rem;
-            font-weight: 700;
-            margin-bottom: 1.5rem;
-            line-height: 1.1;
+        header h1 {
+            font-size: 24px;
         }
 
-        .hero p {
-            font-size: 1.25rem;
-            color: #a3a3a3;
-            max-width: 700px;
-            margin: 0 auto 3rem;
+        nav {
+            margin-top: 10px;
         }
 
-        .hero-buttons {
+        nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .pricing {
             display: flex;
-            gap: 1rem;
-            justify-content: center;
+            gap: 20px;
             flex-wrap: wrap;
         }
 
-        .btn-primary {
-            background: #ffffff;
-            color: #000000;
-            padding: 1rem 2rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: all 0.3s;
-            border: none;
-            cursor: pointer;
-            font-size: 1rem;
+        .price-card {
+            flex: 1;
+            min-width: 250px;
+            border: 1px solid #ddd;
+            padding: 20px;
         }
 
-        .btn-primary:hover {
-            background: #e5e5e5;
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: #ffffff;
-            padding: 1rem 2rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            border: 1px solid #404040;
-            transition: all 0.3s;
-            cursor: pointer;
-            font-size: 1rem;
-        }
-
-        .btn-secondary:hover {
-            border-color: #ffffff;
-            transform: translateY(-2px);
-        }
-
-        /* Features Section */
-        .features {
-            padding: 6rem 2rem;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            color: #a3a3a3;
-            margin-bottom: 4rem;
-            font-size: 1.125rem;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .feature-card {
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
-            border-radius: 12px;
-            padding: 2rem;
-            transition: all 0.3s;
-        }
-
-        .feature-card:hover {
-            border-color: #14b8a6;
-            transform: translateY(-4px);
-        }
-
-        .feature-icon {
-            width: 48px;
-            height: 48px;
-            background: rgba(20, 184, 166, 0.1);
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-            font-size: 1.5rem;
-        }
-
-        .feature-card h3 {
-            font-size: 1.25rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .feature-card p {
-            color: #a3a3a3;
-            line-height: 1.6;
-        }
-
-        /* Pricing Section */
-        .pricing {
-            padding: 6rem 2rem;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .pricing-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2rem;
-            margin-bottom: 3rem;
-        }
-
-        .pricing-card {
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
-            border-radius: 12px;
-            padding: 2.5rem;
-            position: relative;
-            transition: all 0.3s;
-        }
-
-        .pricing-card.recommended {
-            border-color: #14b8a6;
-            background: #0d1414;
-        }
-
-        .pricing-card:hover {
-            transform: translateY(-4px);
-        }
-
-        .recommended-badge {
-            position: absolute;
-            top: 1.5rem;
-            right: 1.5rem;
-            background: #14b8a6;
-            color: #000000;
-            padding: 0.25rem 0.75rem;
-            border-radius: 12px;
-            font-size: 0.75rem;
-            font-weight: 600;
-        }
-
-        .pricing-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
+        .price-card h3 {
+            margin-bottom: 10px;
         }
 
         .price {
-            font-size: 3rem;
-            font-weight: 700;
-            margin: 1rem 0;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 15px 0;
         }
 
-        .price span {
-            font-size: 1.25rem;
-            color: #a3a3a3;
-            font-weight: 400;
-        }
-
-        .pricing-description {
-            color: #a3a3a3;
-            margin-bottom: 2rem;
-        }
-
-        .pricing-features {
+        .price-card ul {
             list-style: none;
-            margin-bottom: 2rem;
+            margin: 15px 0;
         }
 
-        .pricing-features li {
-            padding: 0.75rem 0;
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
+        .price-card li {
+            padding: 5px 0;
         }
 
-        .pricing-features li:before {
-            content: "✓";
-            color: #14b8a6;
-            font-weight: 700;
+        .price-card li:before {
+            content: "✓ ";
         }
 
-        .pricing-button {
-            width: 100%;
-            padding: 1rem;
-            border-radius: 8px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s;
+        button {
+            background: #333;
+            color: #fff;
             border: none;
-            font-size: 1rem;
+            padding: 10px 20px;
+            cursor: pointer;
+            width: 100%;
         }
 
-        .pricing-card.recommended .pricing-button {
-            background: #ffffff;
-            color: #000000;
+        button:hover {
+            background: #555;
         }
 
-        .pricing-card:not(.recommended) .pricing-button {
-            background: transparent;
-            color: #ffffff;
-            border: 1px solid #404040;
-        }
-
-        .pricing-button:hover {
-            transform: translateY(-2px);
-        }
-
-        /* Enterprise Section */
-        .enterprise {
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
-            border-radius: 12px;
-            padding: 2.5rem;
-        }
-
-        .enterprise h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .enterprise-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-        }
-
-        .enterprise-features {
-            flex: 1;
-            list-style: none;
-        }
-
-        .enterprise-features li {
-            padding: 0.5rem 0;
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .enterprise-features li:before {
-            content: "✓";
-            color: #14b8a6;
-            font-weight: 700;
-        }
-
-        /* Locations Section */
-        .locations {
-            padding: 6rem 2rem;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .locations-grid {
+        .features {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
         }
 
-        .location-card {
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
-            border-radius: 8px;
-            padding: 1.5rem;
-            text-align: center;
-            transition: all 0.3s;
+        .feature {
+            border: 1px solid #ddd;
+            padding: 15px;
         }
 
-        .location-card:hover {
-            border-color: #14b8a6;
-            transform: translateY(-2px);
+        .feature h3 {
+            margin-bottom: 10px;
         }
 
-        .location-flag {
-            font-size: 2rem;
-            margin-bottom: 0.5rem;
+        form {
+            max-width: 500px;
         }
 
-        .location-name {
-            font-weight: 600;
-            margin-bottom: 0.25rem;
-        }
-
-        .location-count {
-            color: #a3a3a3;
-            font-size: 0.875rem;
-        }
-
-        /* FAQ Section */
-        .faq {
-            padding: 6rem 2rem;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .faq-item {
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
-            border-radius: 8px;
-            margin-bottom: 1rem;
-            overflow: hidden;
-        }
-
-        .faq-question {
+        input,
+        textarea {
             width: 100%;
-            padding: 1.5rem;
-            background: transparent;
-            border: none;
-            color: #ffffff;
-            font-size: 1.125rem;
-            font-weight: 600;
-            text-align: left;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
         }
 
-        .faq-question:hover {
-            color: #14b8a6;
-        }
-
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease;
-        }
-
-        .faq-answer-content {
-            padding: 0 1.5rem 1.5rem;
-            color: #a3a3a3;
-            line-height: 1.6;
-        }
-
-        .faq-item.active .faq-answer {
-            max-height: 500px;
-        }
-
-        .faq-icon {
-            transition: transform 0.3s;
-        }
-
-        .faq-item.active .faq-icon {
-            transform: rotate(180deg);
-        }
-
-        /* Contact Section */
-        .contact {
-            padding: 6rem 2rem;
-            max-width: 600px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .contact-form {
-            background: #0a0a0a;
-            border: 1px solid #1a1a1a;
-            border-radius: 12px;
-            padding: 2.5rem;
-            margin-top: 2rem;
-        }
-
-        .form-group {
-            margin-bottom: 1.5rem;
-            text-align: left;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 0.5rem;
-            font-weight: 500;
-        }
-
-        .form-group input,
-        .form-group textarea,
-        .form-group select {
-            width: 100%;
-            padding: 0.875rem;
-            background: #000000;
-            border: 1px solid #404040;
-            border-radius: 8px;
-            color: #ffffff;
-            font-size: 1rem;
-            transition: border-color 0.3s;
-        }
-
-        .form-group input:focus,
-        .form-group textarea:focus,
-        .form-group select:focus {
-            outline: none;
-            border-color: #14b8a6;
-        }
-
-        .form-group textarea {
-            resize: vertical;
-            min-height: 120px;
-        }
-
-        /* Footer */
         footer {
-            border-top: 1px solid #1a1a1a;
-            padding: 3rem 2rem;
+            background: #f4f4f4;
+            padding: 20px 0;
+            border-top: 2px solid #ddd;
+            margin-top: 40px;
             text-align: center;
-            color: #a3a3a3;
-        }
-
-        .footer-content {
-            max-width: 1400px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 2rem;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        .footer-links a {
-            color: #a3a3a3;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover {
-            color: #ffffff;
-        }
-
-        /* Mobile Menu */
-        .mobile-menu-btn {
-            display: none;
-            background: transparent;
-            border: none;
-            color: #ffffff;
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .nav-links {
-                display: none;
-            }
-
-            .mobile-menu-btn {
-                display: block;
-            }
-
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero p {
-                font-size: 1rem;
-            }
-
-            .section-title {
-                font-size: 2rem;
-            }
-
-            .pricing-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-content {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-
-        /* Smooth Scroll */
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* Success Message */
-        .success-message {
-            display: none;
-            background: rgba(20, 184, 166, 0.1);
-            border: 1px solid #14b8a6;
-            color: #14b8a6;
-            padding: 1rem;
-            border-radius: 8px;
-            margin-top: 1rem;
-            text-align: center;
-        }
-
-        .success-message.show {
-            display: block;
         }
     </style>
 </head>
 
 <body>
-    Navigation
-    <nav>
-        <div class="nav-container">
-            <div class="logo">ProxyHub</div>
-            <ul class="nav-links">
-                <li><a href="#features">Tính năng</a></li>
-                <li><a href="#pricing">Bảng giá</a></li>
-                <li><a href="#locations">Vị trí</a></li>
-                <li><a href="#faq">FAQ</a></li>
-            </ul>
-            <a href="#contact" class="cta-button">Bắt đầu</a>
-            <button class="mobile-menu-btn">☰</button>
+    <header>
+        <div class="container">
+            <h1>Dịch Vụ Proxy Chất Lượng</h1>
+            <nav>
+                <a href="#pricing">Bảng Giá</a>
+                <a href="#features">Tính Năng</a>
+                <a href="#contact">Liên Hệ</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    Hero Section
-    <section class="hero">
-        <div class="hero-badge">Mới • Proxy tốc độ cao với 99.9% uptime</div>
-        <h1>Proxy chất lượng cao cho mọi nhu cầu</h1>
-        <p>Truy cập không giới hạn với proxy tốc độ cao, ổn định và bảo mật. Hỗ trợ HTTP, HTTPS, SOCKS5 với hơn 195 quốc
-            gia.</p>
-        <div class="hero-buttons">
-            <a href="#pricing" class="btn-primary">Xem bảng giá</a>
-            <a href="#features" class="btn-secondary">Tìm hiểu thêm</a>
-        </div>
-    </section>
+    <div class="container">
+        <section id="intro">
+            <h2>Giới Thiệu</h2>
+            <p>Cung cấp proxy tốc độ cao, ổn định, hỗ trợ 24/7. Phù hợp cho mọi nhu cầu từ cá nhân đến doanh nghiệp.</p>
+        </section>
 
-    Features Section
-    <section id="features" class="features">
-        <h2 class="section-title">Tại sao chọn ProxyHub?</h2>
-        <p class="section-subtitle">Giải pháp proxy toàn diện với hiệu suất vượt trội</p>
-
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon">⚡</div>
-                <h3>Tốc độ cao</h3>
-                <p>Băng thông không giới hạn với tốc độ lên đến 10Gbps. Đảm bảo trải nghiệm mượt mà cho mọi tác vụ.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🔒</div>
-                <h3>Bảo mật tuyệt đối</h3>
-                <p>Mã hóa SSL/TLS, ẩn danh hoàn toàn. IP của bạn được bảo vệ an toàn với công nghệ bảo mật hàng đầu.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🌍</div>
-                <h3>195+ quốc gia</h3>
-                <p>Mạng lưới proxy toàn cầu với hơn 10 triệu IP. Truy cập nội dung từ bất kỳ đâu trên thế giới.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🎯</div>
-                <h3>99.9% Uptime</h3>
-                <p>Hệ thống ổn định với thời gian hoạt động 99.9%. Hỗ trợ 24/7 để đảm bảo dịch vụ không bị gián đoạn.
-                </p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🔄</div>
-                <h3>Xoay IP tự động</h3>
-                <p>Tự động xoay IP theo thời gian hoặc theo yêu cầu. Tối ưu cho scraping và automation.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">📊</div>
-                <h3>Dashboard quản lý</h3>
-                <p>Giao diện quản lý trực quan, theo dõi usage, thống kê chi tiết và API documentation đầy đủ.</p>
-            </div>
-        </div>
-    </section>
-
-    Pricing Section
-    <section id="pricing" class="pricing">
-        <h2 class="section-title">Bảng giá và gói dịch vụ</h2>
-        <p class="section-subtitle">Chọn gói phù hợp với nhu cầu của bạn. Nâng cấp hoặc hạ cấp bất cứ lúc nào.</p>
-
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <h3>Starter</h3>
-                <div class="price">$29<span>/tháng</span></div>
-                <p class="pricing-description">Phù hợp cho cá nhân và dự án nhỏ</p>
-                <ul class="pricing-features">
-                    <li>5GB băng thông</li>
-                    <li>50 IP đồng thời</li>
-                    <li>HTTP, HTTPS, SOCKS5</li>
-                    <li>10+ quốc gia</li>
-                    <li>Hỗ trợ email</li>
-                </ul>
-                <button class="pricing-button" onclick="selectPlan('Starter')">Chọn gói Starter</button>
-            </div>
-
-            <div class="pricing-card recommended">
-                <span class="recommended-badge">Phổ biến</span>
-                <h3>Professional</h3>
-                <div class="price">$99<span>/tháng</span></div>
-                <p class="pricing-description">Cho doanh nghiệp và power users</p>
-                <ul class="pricing-features">
-                    <li>50GB băng thông</li>
-                    <li>500 IP đồng thời</li>
-                    <li>HTTP, HTTPS, SOCKS5</li>
-                    <li>50+ quốc gia</li>
-                    <li>Xoay IP tự động</li>
-                    <li>API access</li>
-                    <li>Hỗ trợ ưu tiên 24/7</li>
-                </ul>
-                <button class="pricing-button" onclick="selectPlan('Professional')">Chọn gói Professional</button>
-            </div>
-
-            <div class="pricing-card">
-                <h3>Business</h3>
-                <div class="price">$299<span>/tháng</span></div>
-                <p class="pricing-description">Giải pháp toàn diện cho doanh nghiệp</p>
-                <ul class="pricing-features">
-                    <li>200GB băng thông</li>
-                    <li>2000 IP đồng thời</li>
-                    <li>HTTP, HTTPS, SOCKS5</li>
-                    <li>195+ quốc gia</li>
-                    <li>Xoay IP tự động</li>
-                    <li>API access</li>
-                    <li>Dedicated account manager</li>
-                    <li>SLA 99.9%</li>
-                </ul>
-                <button class="pricing-button" onclick="selectPlan('Business')">Chọn gói Business</button>
-            </div>
-        </div>
-
-        <div class="enterprise">
-            <h3>Enterprise</h3>
-            <div class="enterprise-content">
-                <div>
-                    <p class="pricing-description">Cho tổ chức lớn cần giải pháp tùy chỉnh</p>
-                    <ul class="enterprise-features">
-                        <li>Băng thông không giới hạn</li>
-                        <li>IP pool riêng biệt</li>
-                        <li>Dedicated infrastructure</li>
-                        <li>Custom integration</li>
-                        <li>24/7 premium support</li>
+        <section id="pricing">
+            <h2>Bảng Giá</h2>
+            <div class="pricing">
+                <div class="price-card">
+                    <h3>Gói Cơ Bản</h3>
+                    <div class="price">200.000đ/tháng</div>
+                    <ul>
+                        <li>10 GB băng thông</li>
+                        <li>50 IP</li>
+                        <li>Tốc độ 10 Mbps</li>
+                        <li>Hỗ trợ email</li>
                     </ul>
+                    <button onclick="alert('Vui lòng liên hệ để đặt mua')">Mua Ngay</button>
                 </div>
-                <button class="btn-primary" onclick="contactSales()">Liên hệ Sales</button>
-            </div>
-        </div>
-    </section>
 
-    Locations Section
-    <section id="locations" class="locations">
-        <h2 class="section-title">Mạng lưới toàn cầu</h2>
-        <p class="section-subtitle">Proxy từ hơn 195 quốc gia trên toàn thế giới</p>
+                <div class="price-card">
+                    <h3>Gói Nâng Cao</h3>
+                    <div class="price">500.000đ/tháng</div>
+                    <ul>
+                        <li>50 GB băng thông</li>
+                        <li>200 IP</li>
+                        <li>Tốc độ 50 Mbps</li>
+                        <li>Hỗ trợ 24/7</li>
+                    </ul>
+                    <button onclick="alert('Vui lòng liên hệ để đặt mua')">Mua Ngay</button>
+                </div>
 
-        <div class="locations-grid">
-            <div class="location-card">
-                <div class="location-flag">🇺🇸</div>
-                <div class="location-name">United States</div>
-                <div class="location-count">2.5M+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇬🇧</div>
-                <div class="location-name">United Kingdom</div>
-                <div class="location-count">800K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇩🇪</div>
-                <div class="location-name">Germany</div>
-                <div class="location-count">600K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇫🇷</div>
-                <div class="location-name">France</div>
-                <div class="location-count">500K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇯🇵</div>
-                <div class="location-name">Japan</div>
-                <div class="location-count">700K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇸🇬</div>
-                <div class="location-name">Singapore</div>
-                <div class="location-count">400K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇦🇺</div>
-                <div class="location-name">Australia</div>
-                <div class="location-count">350K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇧🇷</div>
-                <div class="location-name">Brazil</div>
-                <div class="location-count">450K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇨🇦</div>
-                <div class="location-name">Canada</div>
-                <div class="location-count">550K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇮🇳</div>
-                <div class="location-name">India</div>
-                <div class="location-count">600K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🇰🇷</div>
-                <div class="location-name">South Korea</div>
-                <div class="location-count">400K+ IPs</div>
-            </div>
-            <div class="location-card">
-                <div class="location-flag">🌍</div>
-                <div class="location-name">185+ quốc gia khác</div>
-                <div class="location-count">5M+ IPs</div>
-            </div>
-        </div>
-    </section>
-
-    FAQ Section
-    <section id="faq" class="faq">
-        <h2 class="section-title">Câu hỏi thường gặp</h2>
-        <p class="section-subtitle">Tìm câu trả lời cho các thắc mắc phổ biến</p>
-
-        <div class="faq-list">
-            <div class="faq-item">
-                <button class="faq-question">
-                    Proxy là gì và tại sao tôi cần nó?
-                    <span class="faq-icon">▼</span>
-                </button>
-                <div class="faq-answer">
-                    <div class="faq-answer-content">
-                        Proxy là máy chủ trung gian giữa thiết bị của bạn và internet. Nó giúp ẩn địa chỉ IP thực, tăng
-                        tính bảo mật, truy cập nội dung bị chặn theo vùng địa lý, và thực hiện các tác vụ như web
-                        scraping, automation một cách hiệu quả.
-                    </div>
+                <div class="price-card">
+                    <h3>Gói Doanh Nghiệp</h3>
+                    <div class="price">1.500.000đ/tháng</div>
+                    <ul>
+                        <li>Không giới hạn băng thông</li>
+                        <li>1000+ IP</li>
+                        <li>Tốc độ 100 Mbps</li>
+                        <li>Hỗ trợ ưu tiên</li>
+                    </ul>
+                    <button onclick="alert('Vui lòng liên hệ để đặt mua')">Mua Ngay</button>
                 </div>
             </div>
+        </section>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    Sự khác biệt giữa HTTP, HTTPS và SOCKS5?
-                    <span class="faq-icon">▼</span>
-                </button>
-                <div class="faq-answer">
-                    <div class="faq-answer-content">
-                        HTTP proxy phù hợp cho web browsing cơ bản. HTTPS proxy có mã hóa SSL, bảo mật hơn cho các giao
-                        dịch nhạy cảm. SOCKS5 là protocol linh hoạt nhất, hỗ trợ mọi loại traffic (web, email, P2P) và
-                        có hiệu suất tốt nhất.
-                    </div>
+        <section id="features">
+            <h2>Tính Năng</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Tốc Độ Cao</h3>
+                    <p>Kết nối nhanh, ổn định, không giới hạn băng thông.</p>
+                </div>
+                <div class="feature">
+                    <h3>Bảo Mật</h3>
+                    <p>Mã hóa dữ liệu, bảo vệ thông tin cá nhân tuyệt đối.</p>
+                </div>
+                <div class="feature">
+                    <h3>Nhiều Vị Trí</h3>
+                    <p>Hỗ trợ proxy từ nhiều quốc gia trên toàn thế giới.</p>
+                </div>
+                <div class="feature">
+                    <h3>Hỗ Trợ 24/7</h3>
+                    <p>Đội ngũ kỹ thuật sẵn sàng hỗ trợ mọi lúc.</p>
                 </div>
             </div>
+        </section>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    Tôi có thể thay đổi gói dịch vụ không?
-                    <span class="faq-icon">▼</span>
-                </button>
-                <div class="faq-answer">
-                    <div class="faq-answer-content">
-                        Có, bạn có thể nâng cấp hoặc hạ cấp gói dịch vụ bất cứ lúc nào. Khi nâng cấp, bạn chỉ trả phần
-                        chênh lệch theo tỷ lệ thời gian còn lại. Khi hạ cấp, số tiền thừa sẽ được credit vào tháng tiếp
-                        theo.
-                    </div>
-                </div>
-            </div>
+        <section id="contact">
+            <h2>Liên Hệ</h2>
+            <form onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Họ tên" required>
+                <input type="email" placeholder="Email" required>
+                <input type="tel" placeholder="Số điện thoại" required>
+                <textarea rows="5" placeholder="Nội dung" required></textarea>
+                <button type="submit">Gửi</button>
+            </form>
+        </section>
+    </div>
 
-            <div class="faq-item">
-                <button class="faq-question">
-                    Có hỗ trợ API không?
-                    <span class="faq-icon">▼</span>
-                </button>
-                <div class="faq-answer">
-                    <div class="faq-answer-content">
-                        Có, tất cả gói từ Professional trở lên đều có API access đầy đủ. Bạn có thể quản lý proxy, xoay
-                        IP, xem thống kê và tích hợp vào ứng dụng của mình thông qua RESTful API với documentation chi
-                        tiết.
-                    </div>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    Chính sách hoàn tiền như thế nào?
-                    <span class="faq-icon">▼</span>
-                </button>
-                <div class="faq-answer">
-                    <div class="faq-answer-content">
-                        Chúng tôi cung cấp chính sách hoàn tiền 100% trong vòng 7 ngày đầu tiên nếu bạn không hài lòng
-                        với dịch vụ. Không cần lý do, không câu hỏi phức tạp. Chỉ cần liên hệ support và chúng tôi sẽ xử
-                        lý ngay.
-                    </div>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question">
-                    Proxy có bị chặn không?
-                    <span class="faq-icon">▼</span>
-                </button>
-                <div class="faq-answer">
-                    <div class="faq-answer-content">
-                        Chúng tôi sử dụng residential proxy từ ISP thực, có tỷ lệ thành công cao hơn 99%. IP được xoay
-                        thường xuyên và có hệ thống monitoring tự động để thay thế IP bị chặn ngay lập tức.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    Contact Section
-    <section id="contact" class="contact">
-        <h2 class="section-title">Bắt đầu ngay hôm nay</h2>
-        <p class="section-subtitle">Điền thông tin để nhận tư vấn và báo giá chi tiết</p>
-
-        <form class="contact-form" id="contactForm">
-            <div class="form-group">
-                <label for="name">Họ và tên</label>
-                <input type="text" id="name" name="name" required placeholder="Nguyễn Văn A">
-            </div>
-
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required placeholder="email@example.com">
-            </div>
-
-            <div class="form-group">
-                <label for="plan">Gói dịch vụ quan tâm</label>
-                <select id="plan" name="plan" required>
-                    <option value="">Chọn gói dịch vụ</option>
-                    <option value="starter">Starter - $29/tháng</option>
-                    <option value="professional">Professional - $99/tháng</option>
-                    <option value="business">Business - $299/tháng</option>
-                    <option value="enterprise">Enterprise - Tùy chỉnh</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="message">Nhu cầu sử dụng</label>
-                <textarea id="message" name="message"
-                    placeholder="Mô tả ngắn gọn về nhu cầu sử dụng proxy của bạn..."></textarea>
-            </div>
-
-            <button type="submit" class="btn-primary" style="width: 100%;">Gửi yêu cầu</button>
-
-            <div class="success-message" id="successMessage">
-                ✓ Cảm ơn bạn! Chúng tôi sẽ liên hệ trong vòng 24h.
-            </div>
-        </form>
-    </section>
-
-    Footer
     <footer>
-        <div class="footer-content">
-            <div class="logo">ProxyHub</div>
-            <ul class="footer-links">
-                <li><a href="#features">Tính năng</a></li>
-                <li><a href="#pricing">Bảng giá</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#contact">Liên hệ</a></li>
-            </ul>
-            <div>&copy; 2025 ProxyHub. All rights reserved.</div>
+        <div class="container">
+            <p>&copy; 2025 Dịch Vụ Proxy. Email: sangnguyencoder@gmail.com | Hotline: 0358915206</p>
         </div>
     </footer>
 
     <script>
-        // FAQ Toggle
-        document.querySelectorAll('.faq-question').forEach(button => {
-            button.addEventListener('click', () => {
-                const faqItem = button.parentElement;
-                const isActive = faqItem.classList.contains('active');
-
-                // Close all FAQ items
-                document.querySelectorAll('.faq-item').forEach(item => {
-                    item.classList.remove('active');
-                });
-
-                // Open clicked item if it wasn't active
-                if (!isActive) {
-                    faqItem.classList.add('active');
-                }
-            });
-        });
-
-        // Contact Form Submission
-        document.getElementById('contactForm').addEventListener('submit', (e) => {
+        function handleSubmit(e) {
             e.preventDefault();
-
-            // Get form data
-            const formData = {
-                name: document.getElementById('name').value,
-                email: document.getElementById('email').value,
-                plan: document.getElementById('plan').value,
-                message: document.getElementById('message').value
-            };
-
-            // Show success message
-            document.getElementById('successMessage').classList.add('show');
-
-            // Reset form
+            alert('Cảm ơn bạn đã liên hệ! Chúng tôi sẽ phản hồi sớm nhất.');
             e.target.reset();
-
-            // Hide success message after 5 seconds
-            setTimeout(() => {
-                document.getElementById('successMessage').classList.remove('show');
-            }, 5000);
-
-            // In production, you would send this data to your server
-            console.log('Form submitted:', formData);
-        });
-
-        // Select Plan Function
-        function selectPlan(planName) {
-            // Scroll to contact form
-            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-
-            // Set the plan in the select dropdown
-            const planSelect = document.getElementById('plan');
-            const planValue = planName.toLowerCase();
-            planSelect.value = planValue;
-
-            // Focus on name input
-            setTimeout(() => {
-                document.getElementById('name').focus();
-            }, 500);
         }
-
-        // Contact Sales Function
-        function contactSales() {
-            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-            document.getElementById('plan').value = 'enterprise';
-            setTimeout(() => {
-                document.getElementById('name').focus();
-            }, 500);
-        }
-
-        // Mobile Menu Toggle (basic implementation)
-        document.querySelector('.mobile-menu-btn').addEventListener('click', () => {
-            const navLinks = document.querySelector('.nav-links');
-            if (navLinks.style.display === 'flex') {
-                navLinks.style.display = 'none';
-            } else {
-                navLinks.style.display = 'flex';
-                navLinks.style.flexDirection = 'column';
-                navLinks.style.position = 'absolute';
-                navLinks.style.top = '100%';
-                navLinks.style.left = '0';
-                navLinks.style.right = '0';
-                navLinks.style.background = '#000';
-                navLinks.style.padding = '1rem';
-                navLinks.style.borderTop = '1px solid #1a1a1a';
-            }
-        });
-
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
-        });
     </script>
 </body>
 
